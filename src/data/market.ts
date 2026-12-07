@@ -34,20 +34,20 @@ export type IndexRiskStats = {
 };
 
 export const marketSnapshot = {
-  asOf: "2026-12-02",
+  asOf: "2026-12-04",
   source: "Wind",
-  // A股/港股/美股均为 12-02 收盘
+  // A股/港股/美股均为 12-04（上周五）收盘，周末休市
   quotes: [
-    { code: "000016.SH", name: "上证50", nameEn: "SSE 50", market: "CN" as Market, chgPct: -0.10, ytdPct: -6.34 },
-    { code: "000300.SH", name: "沪深300", nameEn: "CSI 300", market: "CN" as Market, chgPct: -0.15, ytdPct: -11.96 },
-    { code: "000905.SH", name: "中证500", nameEn: "CSI 500", market: "CN" as Market, chgPct: 1.18, ytdPct: -11.96 },
-    { code: "SPX.GI", name: "标普500", nameEn: "S&P 500", market: "US" as Market, chgPct: -0.04, ytdPct: 8.12 },
-    { code: "NDX.GI", name: "纳斯达克100", nameEn: "Nasdaq 100", market: "US" as Market, chgPct: -0.57, ytdPct: 8.39 },
-    { code: "HSCI.HI", name: "恒生综合", nameEn: "Hang Seng", market: "HK" as Market, chgPct: -0.57, ytdPct: -16.77 },
+    { code: "000016.SH", name: "上证50", nameEn: "SSE 50", market: "CN" as Market, chgPct: -0.34, ytdPct: -6.88 },
+    { code: "000300.SH", name: "沪深300", nameEn: "CSI 300", market: "CN" as Market, chgPct: -1.33, ytdPct: -13.48 },
+    { code: "000905.SH", name: "中证500", nameEn: "CSI 500", market: "CN" as Market, chgPct: -2.72, ytdPct: -14.07 },
+    { code: "SPX.GI", name: "标普500", nameEn: "S&P 500", market: "US" as Market, chgPct: -1.47, ytdPct: 6.60 },
+    { code: "NDX.GI", name: "纳斯达克100", nameEn: "Nasdaq 100", market: "US" as Market, chgPct: -2.59, ytdPct: 6.52 },
+    { code: "HSCI.HI", name: "恒生综合", nameEn: "Hang Seng", market: "HK" as Market, chgPct: -1.64, ytdPct: -18.41 },
   ],
   valuations: [
-    { code: "000016.SH", name: "上证50", peTtm: 12.03 },
-    { code: "000300.SH", name: "沪深300", peTtm: 13.64 },
+    { code: "000016.SH", name: "上证50", peTtm: 12.00 },
+    { code: "000300.SH", name: "沪深300", peTtm: 13.50 },
   ],
   // 基于 2016-10 至 2026-11 月度 K 线计算（价格口径；最大回撤含月内盘中）
   riskStats: [
